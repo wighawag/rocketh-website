@@ -24,7 +24,7 @@
 		{titles[page.status] ?? 'Something went wrong'}
 	</h1>
 	<!-- the message can be one long word (a raw error): wrap it anywhere -->
-	<p class="text-muted-foreground wrap-anywhere">
+	<p class="wrap-anywhere text-muted-foreground">
 		{#if page.status === 404}
 			There is no page at this address. It may have moved: try the search (Ctrl
 			K), or start again from the home page.
