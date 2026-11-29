@@ -76,6 +76,13 @@ jobs:
         working-directory: rocketh-website
         run: pnpm i --frozen-lockfile
 
+      # `pnpm test` runs web/test/offshoot-divergences.test.ts, which compares
+      # this repo with its stem; the checkout has one commit of one branch, so
+      # fetch the config branch, the history and the stem (QA F27).
+      - name: Fetch the stems
+        working-directory: rocketh-website
+        run: node scripts/fetch-stems.mjs
+
       - name: Check, test, format
         working-directory: rocketh-website/web
         run: |
