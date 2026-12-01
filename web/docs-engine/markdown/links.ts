@@ -12,7 +12,7 @@
  *
  * Internal links are then written RELATIVE to the page (`../install/`), which
  * is what keeps the built site working under any base path and on IPFS, the
- * same reason `svelte.config.js` sets `paths.relative`.
+ * same reason `kit.config.ts` sets `paths.relative`.
  */
 import {posix} from 'node:path';
 

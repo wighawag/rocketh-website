@@ -23,7 +23,7 @@ The second of these is checked by `web/test/svelte-conventions-boundary.test.ts`
 
 ## The framework boundary
 
-- **Only `web/src/lib/kit` may import `$app/*`.** Everything under `web/src/lib/core` takes what it needs from the framework as a parameter (`PathResolver`, `ServiceWorkerEnvironment`), and `web/src/routes/**` is exempt because routes are the framework's own surface. `web/test/framework-boundary.test.ts` enforces this, and `web/src/lib/kit/README.md` explains the scope, including what the rule deliberately does not cover.
+- **Only `web/src/lib/kit` may import `$app/*`.** Everything under `web/src/lib/core` takes what it needs from the framework as a parameter (`PathResolver`, `ServiceWorkerEnvironment`), and `web/src/routes/**` and the worker's entry `web/src/service-worker/index.ts` are exempt because they are the framework's own surface (SvelteKit designates the worker's entry and hands it its manifest there). The public environment comes through one module, `web/src/lib/kit/env.ts` (the only importer of `$app/env/public`), which nothing under `core/` imports. `web/test/framework-boundary.test.ts` enforces this, and `web/src/lib/kit/README.md` explains the scope, including what the rule deliberately does not cover.
 
 - **`web/src/lib/index.ts` is where the app is composed**, which is why it is allowed to import both `./kit/*` and the framework. Anything that composes THIS app belongs there rather than in `core/`.
 
@@ -35,7 +35,7 @@ This template renders a folder of Markdown (`docs/` by default, set in `web/docs
 - **Content is never compiled as Svelte.** A page is an HTML string rendered with `{@html}`. Do not add a path that feeds Markdown to the Svelte compiler: that is what makes `{` in prose safe.
 - **Content is trusted.** Raw HTML is rendered unsanitised, on the stated assumption (README, "Raw HTML") that the content is reviewed like code. A change that renders content from elsewhere must add sanitising in the same change.
 - **Embeds go through the registry** (`web/src/lib/embeds/index.ts`), never through Svelte in Markdown.
-- **Links must keep failing the build when they are dead.** The engine reports them with file and line (`DocsSite.check()`), and the prerender crawl in `svelte.config.js` is the second net. Do not loosen either to get a build through: fix the content.
+- **Links must keep failing the build when they are dead.** The engine reports them with file and line (`DocsSite.check()`), and the prerender crawl in `kit.config.ts` is the second net. Do not loosen either to get a build through: fix the content.
 - **Test the engine without Vite.** `DocsSite` and the Markdown functions take plain values; their tests are in `web/test/docs-engine/`, and the end-to-end suite is `web/e2e/tests/docs.e2e.ts`.
 - **Dev servers**: `pnpm web:dev` serves search from an in-memory index. Stop what you start.
 

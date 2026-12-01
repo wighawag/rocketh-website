@@ -1,7 +1,11 @@
 <script lang="ts">
 	import ChevronLeftIcon from '@lucide/svelte/icons/chevron-left';
 	import {editLink} from '#lib/core/docs/navigation.js';
-	import type {DocModule, DocsManifest, PageMeta} from '#lib/core/docs/types.js';
+	import type {
+		DocModule,
+		DocsManifest,
+		PageMeta,
+	} from '#lib/core/docs/types.js';
 	import DocContent from './DocContent.svelte';
 	import {formatDate} from './format';
 
