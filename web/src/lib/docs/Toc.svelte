@@ -1,7 +1,7 @@
 <script lang="ts">
-	import {createActiveHeading} from '$lib/core/docs/toc';
-	import type {Heading} from '$lib/core/docs/types';
-	import {cn} from '$lib/shadcn/utils';
+	import {createActiveHeading} from '#lib/core/docs/toc.js';
+	import type {Heading} from '#lib/core/docs/types.js';
+	import {cn} from '#lib/shadcn/utils.js';
 
 	let {headings}: {headings: Heading[]} = $props();
 

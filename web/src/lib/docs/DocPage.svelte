@@ -1,5 +1,5 @@
 <script lang="ts">
-	import * as Breadcrumb from '$lib/shadcn/ui/breadcrumb';
+	import * as Breadcrumb from '#lib/shadcn/ui/breadcrumb/index.js';
 	import ChevronLeftIcon from '@lucide/svelte/icons/chevron-left';
 	import ChevronRightIcon from '@lucide/svelte/icons/chevron-right';
 	import PencilIcon from '@lucide/svelte/icons/pencil';
@@ -8,8 +8,8 @@
 		editLink,
 		findSection,
 		neighbours,
-	} from '$lib/core/docs/navigation';
-	import type {DocModule, DocsManifest, PageMeta} from '$lib/core/docs/types';
+	} from '#lib/core/docs/navigation.js';
+	import type {DocModule, DocsManifest, PageMeta} from '#lib/core/docs/types.js';
 	import DocContent from './DocContent.svelte';
 	import Sidebar from './Sidebar.svelte';
 	import Toc from './Toc.svelte';

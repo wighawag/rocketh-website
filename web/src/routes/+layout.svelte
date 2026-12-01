@@ -1,15 +1,15 @@
 <script lang="ts">
-	import Notifications from '$lib/core/notifications/Notifications.svelte';
-	import VersionAndInstallNotfications from '$lib/core/service-worker/VersionAndInstallNotfications.svelte';
-	import NavigationProgress from '$lib/components/NavigationProgress.svelte';
-	import SiteHeader from '$lib/docs/SiteHeader.svelte';
-	import SearchDialog from '$lib/docs/SearchDialog.svelte';
-	import {theme} from '$lib/theme';
-	import {LAYERS} from '$lib/core/ui/layers';
+	import Notifications from '#lib/core/notifications/Notifications.svelte';
+	import VersionAndInstallNotfications from '#lib/core/service-worker/VersionAndInstallNotfications.svelte';
+	import NavigationProgress from '#lib/components/NavigationProgress.svelte';
+	import SiteHeader from '#lib/docs/SiteHeader.svelte';
+	import SearchDialog from '#lib/docs/SearchDialog.svelte';
+	import {theme} from '#lib/theme.js';
+	import {LAYERS} from '#lib/core/ui/layers.js';
 	import {ModeWatcher} from 'mode-watcher';
-	import {docs, notifications, route, search, serviceWorker} from '$lib';
-	import {navigate} from '$lib/kit/navigation';
-	import {routeOfParam} from '$lib/core/docs/routes';
+	import {docs, notifications, route, search, serviceWorker} from '#lib';
+	import {navigate} from '#lib/kit/navigation.js';
+	import {routeOfParam} from '#lib/core/docs/routes.js';
 	import {name} from '../web-config.json';
 	import {navigating, page} from '$app/state';
 	import {onMount} from 'svelte';

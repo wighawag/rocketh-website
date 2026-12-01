@@ -1,6 +1,6 @@
 <script lang="ts">
-	import {enhance} from '$lib/core/docs/enhance';
-	import {embeds} from '$lib/embeds';
+	import {enhance} from '#lib/core/docs/enhance.js';
+	import {embeds} from '#lib/embeds/index.js';
 
 	let {html}: {html: string} = $props();
 </script>

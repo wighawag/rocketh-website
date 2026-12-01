@@ -1,4 +1,4 @@
-import type {EmbedRegistry} from '$lib/core/docs/enhance';
+import type {EmbedRegistry} from '#lib/core/docs/enhance.js';
 
 /**
  * What a page may embed. See "Embeds" in the README for the convention.

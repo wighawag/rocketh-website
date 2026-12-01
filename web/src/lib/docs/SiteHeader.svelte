@@ -1,12 +1,12 @@
 <script lang="ts">
-	import {Button} from '$lib/shadcn/ui/button';
-	import * as Sheet from '$lib/shadcn/ui/sheet';
-	import {Kbd} from '$lib/shadcn/ui/kbd';
+	import {Button} from '#lib/shadcn/ui/button/index.js';
+	import * as Sheet from '#lib/shadcn/ui/sheet/index.js';
+	import {Kbd} from '#lib/shadcn/ui/kbd/index.js';
 	import MenuIcon from '@lucide/svelte/icons/menu';
 	import SearchIcon from '@lucide/svelte/icons/search';
-	import {findSection} from '$lib/core/docs/navigation';
-	import type {DocsManifest} from '$lib/core/docs/types';
-	import {cn} from '$lib/shadcn/utils';
+	import {findSection} from '#lib/core/docs/navigation.js';
+	import type {DocsManifest} from '#lib/core/docs/types.js';
+	import {cn} from '#lib/shadcn/utils.js';
 	import Sidebar from './Sidebar.svelte';
 	import ThemeToggle from './ThemeToggle.svelte';
 	import SocialIcon from './SocialIcon.svelte';
