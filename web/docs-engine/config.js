@@ -1,9 +1,9 @@
 // The docs site's configuration: types, defaults, and how the file is found.
 //
 // Plain JavaScript with JSDoc types, on purpose: it is read by THREE kinds of
-// caller (`vite.config.ts` through the Vite plugin, `svelte.config.js` for the
+// caller (`vite.config.ts` through the Vite plugin, `kit.config.ts` for the
 // prerender error handler, and `docs-engine/postbuild.js` after the build),
-// and only the first of those can import TypeScript.
+// and the last of those cannot import TypeScript.
 
 import {existsSync} from 'node:fs';
 import {dirname, isAbsolute, resolve} from 'node:path';

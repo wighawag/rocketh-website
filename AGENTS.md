@@ -35,7 +35,7 @@ This template renders a folder of Markdown (`docs/` by default, set in `web/docs
 - **Content is never compiled as Svelte.** A page is an HTML string rendered with `{@html}`. Do not add a path that feeds Markdown to the Svelte compiler: that is what makes `{` in prose safe.
 - **Content is trusted.** Raw HTML is rendered unsanitised, on the stated assumption (README, "Raw HTML") that the content is reviewed like code. A change that renders content from elsewhere must add sanitising in the same change.
 - **Embeds go through the registry** (`web/src/lib/embeds/index.ts`), never through Svelte in Markdown.
-- **Links must keep failing the build when they are dead.** The engine reports them with file and line (`DocsSite.check()`), and the prerender crawl in `svelte.config.js` is the second net. Do not loosen either to get a build through: fix the content.
+- **Links must keep failing the build when they are dead.** The engine reports them with file and line (`DocsSite.check()`), and the prerender crawl in `kit.config.ts` is the second net. Do not loosen either to get a build through: fix the content.
 - **Test the engine without Vite.** `DocsSite` and the Markdown functions take plain values; their tests are in `web/test/docs-engine/`, and the end-to-end suite is `web/e2e/tests/docs.e2e.ts`.
 - **Dev servers**: `pnpm web:dev` serves search from an in-memory index. Stop what you start.
 

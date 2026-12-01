@@ -234,7 +234,7 @@ Search is [Pagefind](https://pagefind.app), opened with Ctrl K (Cmd K on macOS) 
 A dead link fails the build, twice over:
 
 - The docs engine resolves every link and every `#anchor` while it renders, and reports the file and line of each problem. Under `vite dev` these are warnings, and `vite build` stops on them.
-- SvelteKit's prerender crawl follows every link of the built pages, including those components render, and fails on a page that does not exist (`handleHttpError`) or an anchor that is not on its page (`handleMissingId`). See `prerender` in `web/svelte.config.js`.
+- SvelteKit's prerender crawl follows every link of the built pages, including those components render, and fails on a page that does not exist (`handleHttpError`) or an anchor that is not on its page (`handleMissingId`). See `prerender` in `web/kit.config.ts`.
 
 ## How it works
 
@@ -276,11 +276,11 @@ The engine (`web/docs-engine/`), `web/src/lib/core/docs/` and the components in 
 
 ## Inherited from `template-svelte-shadcn`
 
-- `web/src/lib/shadcn/`: the vendored shadcn-svelte kit. This template added `breadcrumb`, `command`, `input-group`, `kbd`, `sheet` and `textarea`. Add more with:
+- `web/src/lib/shadcn/`: the vendored shadcn-svelte kit. This template added `breadcrumb`, `command`, `input-group`, `kbd` and `textarea` (its `sheet` is template-svelte-shadcn's now). Add more with:
 
   ```bash
   cd web
   npx shadcn-svelte@latest add <component>
   ```
 
-- The `$ui` alias, through which `core/` reaches the kit (see `web/src/lib/core/ui/README.md`), and the theme tokens in `web/src/app.css`.
+- The `#ui/*` subpath import in `web/package.json`, through which `core/` reaches the kit (see `web/src/lib/core/ui/README.md`), and the theme tokens in `web/src/app.css`.
