@@ -9,7 +9,11 @@
 		findSection,
 		neighbours,
 	} from '#lib/core/docs/navigation.js';
-	import type {DocModule, DocsManifest, PageMeta} from '#lib/core/docs/types.js';
+	import type {
+		DocModule,
+		DocsManifest,
+		PageMeta,
+	} from '#lib/core/docs/types.js';
 	import DocContent from './DocContent.svelte';
 	import Sidebar from './Sidebar.svelte';
 	import Toc from './Toc.svelte';
