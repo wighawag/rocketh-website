@@ -29,7 +29,7 @@ AGENTS.md                      the template's rules, then the docs engine's (its
 README.md                      the docs template's README: the engine, the content folder and what a site changes
 pnpm-lock.yaml                 the lockfile with the docs engine's dependencies
 web/package.json               the docs engine's dependencies (the unified Markdown pipeline, Shiki, Pagefind, github-slugger), and bits-ui and lucide newer than the stem's (a bump whose home is template-svelte-shadcn)
-web/svelte.config.js           the docs config loaded, and the prerender crawl told about the content's public files, copied in after the build
+web/kit.config.ts              the docs config loaded, and the prerender crawl told about the content's public files, copied in after the build
 web/vite.plugins.ts            the docs engine's Vite plugin, beside Tailwind, in the slot every repo puts its plugins
 
 # The site
