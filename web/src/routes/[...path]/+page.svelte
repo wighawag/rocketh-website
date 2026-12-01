@@ -1,13 +1,13 @@
 <script lang="ts">
-	import Head from '$lib/Head.svelte';
-	import DocPage from '$lib/docs/DocPage.svelte';
-	import HomePage from '$lib/docs/HomePage.svelte';
-	import ArticlePage from '$lib/docs/ArticlePage.svelte';
-	import ArticlesPage from '$lib/docs/ArticlesPage.svelte';
-	import RedirectPage from '$lib/docs/RedirectPage.svelte';
-	import {latest, pageUpdates} from '$lib/core/docs/live';
-	import {docs, route} from '$lib';
-	import {url} from '$lib/kit/paths';
+	import Head from '#lib/Head.svelte';
+	import DocPage from '#lib/docs/DocPage.svelte';
+	import HomePage from '#lib/docs/HomePage.svelte';
+	import ArticlePage from '#lib/docs/ArticlePage.svelte';
+	import ArticlesPage from '#lib/docs/ArticlesPage.svelte';
+	import RedirectPage from '#lib/docs/RedirectPage.svelte';
+	import {latest, pageUpdates} from '#lib/core/docs/live.js';
+	import {docs, route} from '#lib';
+	import {url} from '#lib/kit/paths.js';
 	import {name, canonicalURL} from '../../web-config.json';
 
 	let {data} = $props();

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import {forwardingTarget} from '$lib/core/docs/redirect';
+	import {forwardingTarget} from '#lib/core/docs/redirect.js';
 	/**
 	 * The forwarding page of an old address (`redirects` in docs.config.js).
 	 *

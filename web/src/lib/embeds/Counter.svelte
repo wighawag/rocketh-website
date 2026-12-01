@@ -1,5 +1,5 @@
 <script lang="ts">
-	import {Button} from '$lib/shadcn/ui/button';
+	import {Button} from '#lib/shadcn/ui/button/index.js';
 
 	let {start = 0, label = 'Count'}: {start?: number; label?: string} = $props();
 	// svelte-ignore state_referenced_locally

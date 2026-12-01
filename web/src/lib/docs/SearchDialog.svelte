@@ -1,6 +1,6 @@
 <script lang="ts">
-	import * as Command from '$lib/shadcn/ui/command';
-	import type {SearchState} from '$lib/core/docs/search';
+	import * as Command from '#lib/shadcn/ui/command/index.js';
+	import type {SearchState} from '#lib/core/docs/search.js';
 	import type {Readable} from 'svelte/store';
 
 	interface Props {

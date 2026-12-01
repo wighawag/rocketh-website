@@ -1,7 +1,7 @@
 <script lang="ts">
-	import {Button} from '$lib/shadcn/ui/button';
-	import * as Card from '$lib/shadcn/ui/card';
-	import type {DocModule, Feature, Hero} from '$lib/core/docs/types';
+	import {Button} from '#lib/shadcn/ui/button/index.js';
+	import * as Card from '#lib/shadcn/ui/card/index.js';
+	import type {DocModule, Feature, Hero} from '#lib/core/docs/types.js';
 	import DocContent from './DocContent.svelte';
 
 	interface Props {

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import {page} from '$app/state';
-	import {Button} from '$lib/shadcn/ui/button';
-	import {docs, route} from '$lib';
+	import {Button} from '#lib/shadcn/ui/button/index.js';
+	import {docs, route} from '#lib';
 
 	const titles: Record<number, string> = {
 		404: 'Page not found',

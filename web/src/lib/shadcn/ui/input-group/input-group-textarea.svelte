@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Textarea } from "$lib/shadcn/ui/textarea/index.js";
-	import { cn } from "$lib/shadcn/utils.js";
+	import { Textarea } from "#lib/shadcn/ui/textarea/index.js";
+	import { cn } from "#lib/shadcn/utils.js";
 	import type { ComponentProps } from "svelte";
 
 	let {

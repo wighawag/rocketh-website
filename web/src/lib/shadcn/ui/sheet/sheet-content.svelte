@@ -5,11 +5,11 @@
 <script lang="ts">
 	import { Dialog as SheetPrimitive } from "bits-ui";
 	import XIcon from '@lucide/svelte/icons/x';
-	import { Button } from "$lib/shadcn/ui/button/index.js";
-	import { cn, type WithoutChildrenOrChild } from "$lib/shadcn/utils.js";
+	import { Button } from "#lib/shadcn/ui/button/index.js";
+	import { cn, type WithoutChildrenOrChild } from "#lib/shadcn/utils.js";
 	import SheetOverlay from "./sheet-overlay.svelte";
 	import SheetPortal from "./sheet-portal.svelte";
-	import { DRAWER_LAYER } from "$lib/core/ui/layers";
+	import { DRAWER_LAYER } from "#lib/core/ui/layers.js";
 	import type { Snippet } from "svelte";
 	import type { ComponentProps } from "svelte";
 

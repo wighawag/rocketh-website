@@ -1,7 +1,7 @@
 import {error} from '@sveltejs/kit';
-import {docs} from '$lib';
-import {findPage} from '$lib/core/docs/navigation';
-import {routeOfParam} from '$lib/core/docs/routes';
+import {docs} from '#lib';
+import {findPage} from '#lib/core/docs/navigation.js';
+import {routeOfParam} from '#lib/core/docs/routes.js';
 import type {EntryGenerator, PageLoad} from './$types';
 
 /**

@@ -1,9 +1,9 @@
 <script lang="ts">
-	import * as Collapsible from '$lib/shadcn/ui/collapsible';
+	import * as Collapsible from '#lib/shadcn/ui/collapsible/index.js';
 	import ChevronRightIcon from '@lucide/svelte/icons/chevron-right';
-	import {containsRoute} from '$lib/core/docs/navigation';
-	import type {NavItem} from '$lib/core/docs/types';
-	import {cn} from '$lib/shadcn/utils';
+	import {containsRoute} from '#lib/core/docs/navigation.js';
+	import type {NavItem} from '#lib/core/docs/types.js';
+	import {cn} from '#lib/shadcn/utils.js';
 
 	interface Props {
 		items: NavItem[];

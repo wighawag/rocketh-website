@@ -1,7 +1,7 @@
 <script lang="ts">
 	import RssIcon from '@lucide/svelte/icons/rss';
-	import {articles, emptyArticles} from '$lib/core/docs/navigation';
-	import type {DocModule, DocsManifest} from '$lib/core/docs/types';
+	import {articles, emptyArticles} from '#lib/core/docs/navigation.js';
+	import type {DocModule, DocsManifest} from '#lib/core/docs/types.js';
 	import DocContent from './DocContent.svelte';
 	import {formatDate} from './format';
 
