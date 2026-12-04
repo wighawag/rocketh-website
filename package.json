@@ -30,8 +30,8 @@
     "web:test": "pnpm --filter ./web test",
     "test": "pnpm web:test",
     "verify": "pnpm web:check && pnpm web:test && pnpm web:build",
-    "-- 'verify' is what a green tree means, and .github/workflows/test.yml --": "",
-    "-- runs it, with format:check, on every push and pull request ----------": "",
+    "-- 'verify' is what a green tree means; .github/workflows/verify.yml ---": "",
+    "-- runs the same checks against a rocketh checkout, with the e2e -------": "",
     "---------------------- DEPLOY ----------------------": "",
     "build": "pnpm web:build",
     "serve": "pnpm run --filter ./web serve",
@@ -39,6 +39,5 @@
     "stop": "zellij kill-session $npm_package_name",
     "start:pnpm": "pnpm -r dev",
     "start": "zellij-launcher a $npm_package_name || zellij -n zellij.kdl -s $npm_package_name"
-  },
-  "license": "AGPL-3.0-only"
+  }
 }

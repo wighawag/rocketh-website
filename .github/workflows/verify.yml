@@ -52,6 +52,8 @@ jobs:
           path: rocketh
           persist-credentials: false
 
+      # pnpm 11, the site's; in the rocketh checkout it hands over to the pnpm
+      # rocketh's packageManager pins (10.28.1, measured).
       - name: Setup pnpm
         uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
         with:
