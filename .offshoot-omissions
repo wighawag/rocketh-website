@@ -77,3 +77,7 @@ web/src/lib/embeds/hello-element.ts
 # search, code groups, containers, theme, the small-screen menu, a redirect)
 # on real pages, plus the playground.
 web/e2e/tests/docs.e2e.ts
+
+# The template's CI: this site builds only against a rocketh checkout, which its
+# own .github/workflows/verify.yml provides.
+.github/workflows/test.yml

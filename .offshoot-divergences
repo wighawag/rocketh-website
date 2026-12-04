@@ -24,12 +24,13 @@
 # carries this file unchanged and the check says it has none.
 
 # The workspace
-.offshoot-omissions          this site's own list: the template's sample content, its sample embeds and the e2e suite that drives them
+.offshoot-omissions          this site's own list: the template's sample content, its sample embeds and the e2e suite that drives them, and the template's CI workflow
+LICENSE                      the site's licence, AGPL-3.0 (the template's is MIT)
 AGENTS.md                    the template's rules, then this site's: the content is rocketh's, the playground is never an npm release, the checks need `ROCKETH_DIR`
 README.md                    rocketh.dev's README, with what is specific to this site
 package.json                 the workspace's name, and its AGPL-3.0 license
 pnpm-lock.yaml               the lockfile with fflate added
-web/package.json             fflate, which packs a code block's files into its "open in playground" link
+web/package.json             its AGPL-3.0 license; fflate, which packs a code block's files into its "open in playground" link
 
 # The site
 web/docs.config.js           the content: the rocketh checkout's Markdown (`ROCKETH_DIR`, else `../rocketh`)
