@@ -41,6 +41,6 @@ This template renders a folder of Markdown (`docs/` by default, set in `web/docs
 
 ## Code inherited from the template
 
-`template-svelte` is the root of a tree of templates, and a project made from any of them inherits `web/src/lib/core`, `web/src/lib/kit` and the two boundary tests above, in most cases byte-identical. Do not edit them for one project's convenience: every local edit is a conflict in each later update. A change that any project made from the same template would want belongs in that template (the highest one where it still makes sense), and comes back to the project as an update.
+`template-svelte` is the root of a tree of templates, and a project made from any of them inherits `web/src/lib/core`, `web/src/lib/kit` and the two boundary tests above, in most cases byte-identical. Do not edit them for one project's convenience: every local edit is a conflict in each later update. A change that any project made from the same template would want belongs in that template (the highest one where it still makes sense), and comes back to the project as an update (`TEMPLATE-TREE.md` says how a project takes one).
 
 A docs site made from this template should normally change only `web/docs.config.js`, `web/src/web-config.json`, `web/src/lib/embeds/`, the theme tokens in `web/src/app.css` and `web/static/`, plus its content. A fix or feature in the docs engine, `core/docs` or the docs components that is not specific to that site belongs in `template-svelte-docs`.

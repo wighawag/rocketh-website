@@ -14,9 +14,15 @@ template-svelte                    plain scoped CSS, no tailwind
          └─ template-svelte-docs   <- you are here: Markdown docs sites
 ```
 
+[`TEMPLATE-TREE.md`](TEMPLATE-TREE.md) has the whole tree, what a project inherits from it, and how it takes the templates' later improvements.
+
 The blog template has its own Markdown support (mdsvex, posts compiled as Svelte). This one deliberately does not share it: here a page is plain Markdown that is never compiled as Svelte, rendered by a unified (remark/rehype) pipeline.
 
 ## Quick start
+
+To start a site of your own from it: `npm create offshoot@latest wighawag/template-svelte-docs my-docs` (then `npx offshoot update` for the template's later changes, see [`TEMPLATE-TREE.md`](TEMPLATE-TREE.md)).
+
+Node.js 24 or later and pnpm 11 (the exact version is `packageManager` in `package.json`; `corepack enable` provides it).
 
 ```bash
 pnpm install
@@ -26,6 +32,8 @@ pnpm serve          # serve the build
 ```
 
 From `web/`: `pnpm check`, `pnpm test`, `pnpm format:check`, and `pnpm test:e2e` (builds, then drives the built site with Playwright).
+
+The dev server is at <http://localhost:5173> (vite prints the address). `pnpm verify`, from the root, is the type check, the unit tests and the build, which CI runs with the format check. In a fresh clone, run `node scripts/fetch-stems.mjs` once before it: one of its tests compares this repository with template-svelte-shadcn, and fails until it has been fetched (see [`TEMPLATE-TREE-NODE.md`](TEMPLATE-TREE-NODE.md), which also says how this repository takes an update from it).
 
 ## Pointing the site at your content
 
