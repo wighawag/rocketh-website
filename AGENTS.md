@@ -54,4 +54,4 @@ This repository is the SITE of rocketh.dev, made from `template-svelte-docs` (th
 - **The playground is never an npm release.** `web/vite.plugins.ts` aliases `@rocketh/playground` to the build in the rocketh checkout, so build it there first: `pnpm i && pnpm docs:widgets` in rocketh.
 - **Checks** need a built rocketh checkout: in `web/`, `pnpm check`, `pnpm test`, `pnpm format:check`, `pnpm build`, `pnpm test:e2e`. Point them at a rocketh worktree with `ROCKETH_DIR=<path>`.
 - **Deployment** is rocketh's `.github/workflows/deploy.yml`, which pins a commit of this repository. A change here reaches rocketh.dev only through a rocketh pull request that moves that pin and names the commit it was verified against.
-- **Files dropped from the template** are listed with their reason in `.offshoot-omissions`; keep it in step (`node scripts/check-omissions.mjs stem/main`).
+- **Files dropped from the template** are listed with their reason in `.offshoot-omissions`; keep it in step (`pnpm exec offshoot tree check omissions stem/main`).
