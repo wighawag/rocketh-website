@@ -6,7 +6,7 @@ This repository holds the SITE, and the articles. The documentation (the Markdow
 
 The articles are the exception, and live in `articles/` here: a page of the documentation describes the code and changes with it, while an article is a dated piece about the project and belongs to the site. They are listed at `/articles/`, linked from the header, and in the feed at `/feed.xml`. An article is a Markdown file with a `title` and a `date` in its frontmatter (see the template's README, "Articles"); it links to the documentation by site path (`/documentation/unknown-signers/`), and the build checks those links against the rocketh checkout like any other. An article with `draft: true` stays here but is left out of the build (the dev server still shows it, marked as a draft), and while no article is published the articles page says "Coming soon.".
 
-It is made from [template-svelte-docs](https://github.com/wighawag/template-svelte-docs), tracked as the `stem` remote: an improvement that is not specific to rocketh.dev goes to the template first and comes down from there. [`TEMPLATE-TREE-NODE.md`](TEMPLATE-TREE-NODE.md) says how this repository takes an update from the template, and [`TEMPLATE-TREE.md`](TEMPLATE-TREE.md) what it inherits.
+It is made from [template-svelte-docs](https://github.com/wighawag/template-svelte-docs), tracked as the `stem` remote: an improvement that is not specific to rocketh.dev goes to the template first and comes down from there. [`TEMPLATE-TREE-NODE.md`](https://github.com/wighawag/template-svelte/blob/main/TEMPLATE-TREE-NODE.md) says how this repository takes an update from the template, and [`TEMPLATE-TREE.md`](TEMPLATE-TREE.md) what it inherits.
 
 ## How it is built and deployed
 
@@ -39,7 +39,7 @@ ROCKETH_DIR=~/dev/worktrees/rocketh/my-branch pnpm build
 
 From `web/`: `pnpm check`, `pnpm test`, `pnpm format:check`, and `pnpm test:e2e` (builds, then drives the built site against the rocketh content, the playground included).
 
-It needs Node.js 24 or later and pnpm 11 (the exact version is `packageManager` in `package.json`; `corepack enable` provides it); the dev server is at <http://localhost:5173> (vite prints the address). `pnpm verify`, from the root, is the type check, the unit tests and the build. In a fresh clone, run `node scripts/fetch-stems.mjs` once before it: one of its tests compares this repository with the template, and fails until it has been fetched.
+It needs Node.js 24 or later and pnpm 11 (the exact version is `packageManager` in `package.json`; `corepack enable` provides it); the dev server is at <http://localhost:5173> (vite prints the address). `pnpm verify`, from the root, is the type check, the unit tests and the build. In a fresh clone, run `pnpm exec offshoot tree fetch-stems` once before it: one of its tests compares this repository with the template, and fails until it has been fetched.
 
 ## What is specific to this site
 
