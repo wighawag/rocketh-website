@@ -25,7 +25,7 @@ pnpm serve          # serve the build
 
 From `web/`: `pnpm check`, `pnpm test`, `pnpm format:check`, and `pnpm test:e2e` (builds, then drives the built site with Playwright).
 
-The dev server is at <http://localhost:5173> (vite prints the address). `pnpm verify`, from the root, is the type check, the unit tests and the build, which CI runs with the format check. In a fresh clone, run `node scripts/fetch-stems.mjs` once before it: one of its tests compares this repository with template-svelte-shadcn, and fails until it has been fetched (see [`TEMPLATE-TREE-NODE.md`](TEMPLATE-TREE-NODE.md), which also says how this repository takes an update from it).
+The dev server is at <http://localhost:5173> (vite prints the address). `pnpm verify`, from the root, is the type check, the unit tests and the build, which CI runs with the format check. In a fresh clone, run `pnpm exec offshoot tree fetch-stems` once before it: one of its tests compares this repository with template-svelte-shadcn, and fails until it has been fetched (see [`TEMPLATE-TREE-NODE.md`](https://github.com/wighawag/template-svelte/blob/main/TEMPLATE-TREE-NODE.md), which also says how this repository takes an update from it).
 
 ## Pointing the site at your content
 
