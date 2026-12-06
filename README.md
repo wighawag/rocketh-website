@@ -6,21 +6,13 @@ The content in `docs/` is sample content that exercises every feature. Replace i
 
 ## Where this sits
 
-```
-template-svelte                    plain scoped CSS, no tailwind
- └─ template-svelte-tailwind       CSS replaced with tailwind
-     ├─ template-svelte-tailwind-blog
-     └─ template-svelte-shadcn     tailwind + shadcn kit
-         └─ template-svelte-docs   <- you are here: Markdown docs sites
-```
-
-[`TEMPLATE-TREE.md`](TEMPLATE-TREE.md) has the whole tree, what a project inherits from it, and how it takes the templates' later improvements.
+It grows from [template-svelte-shadcn](https://github.com/wighawag/template-svelte-shadcn) (Tailwind and the shadcn-svelte kit, on [template-svelte](https://github.com/wighawag/template-svelte)). [`TEMPLATE-TREE.md`](TEMPLATE-TREE.md) has the whole tree, what a project inherits from it, and how it takes the templates' later improvements.
 
 The blog template has its own Markdown support (mdsvex, posts compiled as Svelte). This one deliberately does not share it: here a page is plain Markdown that is never compiled as Svelte, rendered by a unified (remark/rehype) pipeline.
 
 ## Quick start
 
-To start a site of your own from it: `npm create offshoot@latest wighawag/template-svelte-docs my-docs` (then `npx offshoot update` for the template's later changes, see [`TEMPLATE-TREE.md`](TEMPLATE-TREE.md)).
+To start a site of your own from it: `npm create offshoot@latest wighawag/template-svelte-docs <your-docs>` (then `npx offshoot update` for the template's later changes, see [`TEMPLATE-TREE.md`](TEMPLATE-TREE.md)).
 
 Node.js 24 or later and pnpm 11 (the exact version is `packageManager` in `package.json`; `corepack enable` provides it).
 
