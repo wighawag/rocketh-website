@@ -78,6 +78,13 @@ jobs:
         working-directory: rocketh-website
         run: pnpm i --frozen-lockfile
 
+      # The dev stack's conventions (panes through grun), checked by templint,
+      # the maintainer's tool and no dependency.
+      - name: templint
+        if: hashFiles('rocketh-website/.offshoot-omissions') != ''
+        working-directory: rocketh-website
+        run: npx -y templint@0.1
+
       # `pnpm test` runs web/test/offshoot-tree.test.ts, which compares this
       # repo with its stem; the checkout has one commit of one branch, so fetch
       # the config branch, the history and the stem (QA F27).
