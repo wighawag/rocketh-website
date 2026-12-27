@@ -5,7 +5,7 @@ description: 'rocketh can now run your deploy scripts on a chain inside its own 
 image: /articles/2027-01-05-test-your-contracts-the-way-you-deploy-them.png
 ---
 
-![Test your contracts without a node, with rocketh](/articles/2027-01-05-test-your-contracts-the-way-you-deploy-them.png)
+![A deploy script without its setGame step, and the test that fails with the lines of Solidity: Vault.sol line 19, Game.sol line 14](/articles/2027-01-05-test-your-contracts-the-way-you-deploy-them.png)
 
 A contract can pass all its tests and still be deployed wrong. A test often sets up its contracts by itself, with a few lines written for that test, while the real network gets what the deploy scripts do. If a script forgets a step, the tests know nothing about it.
 
@@ -214,10 +214,6 @@ I tried it on [jolly-roger](https://github.com/wighawag/jolly-roger), my templat
 It does not fork. To rehearse an upgrade against a live network, use anvil or Hardhat: [Rehearse on a fork](/documentation/fork-runs/).
 
 It is also a small node, so it does not answer everything anvil and Hardhat do. That list gets shorter with each release, so I keep it in the documentation and not here: [What differs from anvil](/documentation/in-process-chain/#what-differs-from-anvil) is always the current one.
-
-## What comes next
-
-I am working on something I am quite excited about: a Solidity debugger that runs in the page, next to your app. A transaction fails, and you step through its source and look at its variables, right there. It will get its own article when it is released.
 
 ## Try it
 
